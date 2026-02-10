@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkyWay Travels</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <style>
+    /* Hero Animation */
+    .hero-text {
+      animation: fadeZoom 1.5s ease-in-out forwards;
+    }
+
+    @keyframes fadeZoom {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Destination Card Hover */
+    .destination-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .destination-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 25px rgba(0,0,0,0.15);
+    }
+
+    /* Pricing Table Hover */
+    .pricing-card {
+      transition: border 0.3s ease, transform 0.3s ease;
+    }
+    .pricing-card:hover {
+      border-color: #38bdf8;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- ===== HEADER ===== -->
+<header class="bg-sky-500 text-white">
+  <div class="container mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold">SkyWay Travels</h1>
+    <nav class="space-x-6">
+      <a href="#" class="hover:text-orange-300">Home</a>
+      <a href="#" class="hover:text-orange-300">Destinations</a>
+      <a href="#" class="hover:text-orange-300">Packages</a>
+      <a href="#" class="hover:text-orange-300">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="h-[80vh] bg-cover bg-center flex items-center justify-center"
+  style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+  <div class="text-center text-white hero-text">
+    <h2 class="text-5xl font-bold mb-4">Explore the World With Us</h2>
+    <p class="text-xl">Your journey begins here</p>
+  </div>
+</section>
+
+<!-- ===== DESTINATIONS ===== -->
+<section class="container mx-auto py-16">
+  <h2 class="text-3xl font-bold text-center mb-10 text-sky-600">Top Destinations</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Card 1 -->
+    <div class="destination-card bg-white rounded-lg shadow-lg overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+      <div class="p-4">
+        <h3 class="text-xl font-semibold">Paris</h3>
+        <p class="text-gray-600">The city of love and lights.</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="destination-card bg-white rounded-lg shadow-lg overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Bali">
+      <div class="p-4">
+        <h3 class="text-xl font-semibold">Bali</h3>
+        <p class="text-gray-600">A tropical paradise.</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="destination-card bg-white rounded-lg shadow-lg overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1548013146-72479768bada" alt="Dubai">
+      <div class="p-4">
+        <h3 class="text-xl font-semibold">Dubai</h3>
+        <p class="text-gray-600">Luxury meets tradition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PACKAGES ===== -->
+<section class="bg-gray-100 py-16">
+  <h2 class="text-3xl font-bold text-center mb-10 text-sky-600">Travel Packages</h2>
+
+  <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+    <!-- Basic -->
+    <div class="pricing-card bg-white border-2 rounded-lg p-6 text-center">
+      <h3 class="text-xl font-bold">Basic</h3>
+      <p class="text-3xl font-bold my-4">$499</p>
+      <p class="mb-4">3 Days / 2 Nights</p>
+      <button class="bg-sky-500 text-white px-6 py-2 rounded hover:bg-sky-600">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Premium (Best Value) -->
+    <div class="pricing-card bg-white border-4 border-orange-400 rounded-lg p-6 text-center">
+      <h3 class="text-xl font-bold">Premium</h3>
+      <p class="text-3xl font-bold my-4">$899</p>
+      <p class="mb-4">5 Days / 4 Nights</p>
+      <span class="text-orange-500 font-semibold">Best Value</span>
+      <br><br>
+      <button class="bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600">
+        Book Now
+      </button>
+    </div>
+
+    <!-- Luxury -->
+    <div class="pricing-card bg-white border-2 rounded-lg p-6 text-center">
+      <h3 class="text-xl font-bold">Luxury</h3>
+      <p class="text-3xl font-bold my-4">$1499</p>
+      <p class="mb-4">7 Days / 6 Nights</p>
+      <button class="bg-green-500 text-white px-6 py-2 rounded hover:bg-green-600">
+        Book Now
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-sky-500 text-white py-6">
+  <div class="container mx-auto text-center">
+    <p>📞 +91 98765 43210 | ✉ skyway@travel.com</p>
+    <div class="mt-4 space-x-4">
+      <a href="#" class="hover:text-orange-300">Facebook</a>
+      <a href="#" class="hover:text-orange-300">Instagram</a>
+      <a href="#" class="hover:text-orange-300">Twitter</a>
+    </div>
+    <p class="mt-4 text-sm">© 2026 SkyWay Travels</p>
+  </div>
+</footer>
+
+</body>
+</html>
